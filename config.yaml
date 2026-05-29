@@ -1,0 +1,21 @@
+# vlp-mcp-agent configuration
+# Loaded from the same directory as server.py, or /etc/vlp-mcp-agent/config.yaml
+
+# Port for HTTP/SSE mode. Ignored in --stdio mode.
+port: 8789
+host: "127.0.0.1"
+
+# URL of the co-located vlp-tools-agent REST API.
+vlp_agent_url: "http://localhost:8787"
+
+# Maximum seconds a shell command is allowed to run.
+default_timeout: 60
+
+# Maximum file size for read_file / download_file (in MB).
+max_file_size_mb: 10
+
+# Paths that read_file, write_file, upload_file, download_file are not allowed to touch.
+blocked_paths:
+  - "/etc/shadow"
+  - "/etc/gshadow"
+  - "/root/.ssh/id_"

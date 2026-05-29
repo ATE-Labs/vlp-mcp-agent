@@ -1,0 +1,4 @@
+fastmcp>=2.0
+httpx[http2]>=0.27
+pyyaml>=6.0
+typing_extensions>=4.12

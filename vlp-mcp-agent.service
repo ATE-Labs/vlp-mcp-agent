@@ -1,0 +1,14 @@
+[Unit]
+Description=VLP MCP Agent — MCP server for VLP lab VM automation
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/opt/vlp-mcp-agent/venv/bin/python /opt/vlp-mcp-agent/vlp_mcp_agent/server.py
+WorkingDirectory=/opt/vlp-mcp-agent
+Restart=no
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
